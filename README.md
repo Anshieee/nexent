@@ -1,6 +1,5 @@
 ![Nexent Banner](./assets/NexentBanner.png)
 
-[![Website](https://img.shields.io/badge/Website-blue?logo=icloud&logoColor=white)](https://nexent.tech)
 [![English](https://img.shields.io/badge/English-README-blue?logo=github)](README.md)
 [![中文](https://img.shields.io/badge/中文-README-green?logo=github)](README_CN.md)
 [![Documentation](https://img.shields.io/badge/Documentation-CN/EN-red?logo=googledocs&logoColor=%23ECD53F)](https://modelengine-group.github.io/nexent)
